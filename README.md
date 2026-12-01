@@ -78,7 +78,7 @@ The dataset comprises **9,440 labeled images** in standard YOLO format across **
 ### Class Distribution & Bounding Box Geometry
 
 <p align="center">
-  <img src="labels.jpg" alt="Dataset Class Distribution and Bounding Box Priors" width="85%"/>
+  <img src="assets/labels.jpg" alt="Dataset Class Distribution and Bounding Box Priors" width="85%"/>
 </p>
 
 * **Class Imbalance:** `car` dominates the dataset with **14,007 instances**, followed by `bus` (**4,038**), `motorbike` (**3,688**), `van` (**1,987**), and `rickshaw` (**1,338**). `truck` (**556**) and `bicycle` (**550**) are minority classes.
@@ -116,7 +116,7 @@ All models were trained at `640×640` resolution (`batch=32`) on **2× NVIDIA Te
 
 ### Training & Validation Progression (`results.jpg`)
 <p align="center">
-  <img src="results.jpg" alt="Training and Validation Loss and mAP Curves" width="95%"/>
+  <img src="assets/results.png" alt="Training and Validation Loss and mAP Curves" width="95%"/>
 </p>
 
 ### Confusion Matrices
@@ -126,8 +126,8 @@ All models were trained at `640×640` resolution (`batch=32`) on **2× NVIDIA Te
     <td align="center"><b>Raw Counts Confusion Matrix</b></td>
   </tr>
   <tr>
-    <td><img src="confusion_matrix_normalized.png" alt="Normalized Confusion Matrix" width="100%"/></td>
-    <td><img src="confusion_matrix.png" alt="Raw Confusion Matrix" width="100%"/></td>
+    <td><img src="assets/confusion_matrix_normalized.png" alt="Normalized Confusion Matrix" width="100%"/></td>
+    <td><img src="assets/confusion_matrix.png" alt="Raw Confusion Matrix" width="100%"/></td>
   </tr>
 </table>
 
@@ -140,16 +140,16 @@ All models were trained at `640×640` resolution (`batch=32`) on **2× NVIDIA Te
     <td align="center"><b>F1-Confidence Curve (<code>Peak = 0.57 @ 0.363</code>)</b></td>
   </tr>
   <tr>
-    <td><img src="BoxPR_curve.png" alt="Precision-Recall Curve" width="100%"/></td>
-    <td><img src="BoxF1_curve.jpg" alt="F1-Confidence Curve" width="100%"/></td>
+    <td><img src="assets/BoxPR_curve.png" alt="Precision-Recall Curve" width="100%"/></td>
+    <td><img src="assets/BoxF1_curve.png" alt="F1-Confidence Curve" width="100%"/></td>
   </tr>
   <tr>
     <td align="center"><b>Precision-Confidence Curve</b></td>
     <td align="center"><b>Recall-Confidence Curve</b></td>
   </tr>
   <tr>
-    <td><img src="BoxP_curve.jpg" alt="Precision-Confidence Curve" width="100%"/></td>
-    <td><img src="BoxR_curve.jpg" alt="Recall-Confidence Curve" width="100%"/></td>
+    <td><img src="assets/BoxP_curve.png" alt="Precision-Confidence Curve" width="100%"/></td>
+    <td><img src="assets/BoxR_curve.png" alt="Recall-Confidence Curve" width="100%"/></td>
   </tr>
 </table>
 </details>

@@ -22,7 +22,6 @@
   <a href="#-dataset-analysis">Dataset</a> •
   <a href="#-benchmarks--results">Benchmarks</a> •
   <a href="#-training--evaluation-curves">Visual Curves</a> •
-  <a href="#-interactive-widgets">Interactive Widgets</a> •
   <a href="#-quickstart">Quickstart</a>
 </p>
 
